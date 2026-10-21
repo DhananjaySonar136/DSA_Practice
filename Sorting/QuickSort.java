@@ -6,45 +6,7 @@ import java.util.Arrays;
 //Time Complexity 
 public class QuickSort {
 
-    // //method to find pivot position
-    // static int findPivot(int arr[],int low,int high){
-    //     int i=low;
-    //     int j=high;
-    //     int pivot=low;  //here pivot assume is the first element in a array(partition)
-
-    //     //run while loop upto i<j
-    //     while(i<j){
-
-    //         //while arr[i] is less then pivot then i++   and i should go upto high
-    //         while(arr[i]<=arr[pivot] && i<high){
-    //             i++;
-    //         }
-
-    //         //while arr[i] is greater than pivot then j--   and j should go upto low
-    //         while(arr[j]>arr[pivot] && j>low){
-    //             j--;
-    //         }
-
-
-    //         //if i and j stucks then swap them i and j   and again while loop runs 
-    //         if(i<j){
-    //             int temp=arr[i];
-    //             arr[i]=arr[j];
-    //             arr[j]=temp;
-    //         }
-    //     }
-
-    //     //if above while loop condition fails means i exceded j then swap pivot with arr[j]
-    //     //And here the pivot is placed at its proper position
-    //     int temp=arr[j];
-    //     arr[j]=arr[pivot];
-    //     arr[pivot]=temp;
-    
-    //     //and now the pivot will be at j position and then return position of pivot means j
-    //     return j;
-    // }
-
-    //method to find pivot position
+    //method to find pivot position and it is used for Sorting Ascending Order
     static int findPivot(int arr[],int low,int high){
         int i=low;
         int j=high;
@@ -54,12 +16,12 @@ public class QuickSort {
         while(i<j){
 
             //while arr[i] is less then pivot then i++   and i should go upto high
-            while(arr[i]>=arr[pivot] && i<high){
+            while(arr[i]<=arr[pivot] && i<high){
                 i++;
             }
 
             //while arr[i] is greater than pivot then j--   and j should go upto low
-            while(arr[j]<arr[pivot] && j>low){
+            while(arr[j]>arr[pivot] && j>low){
                 j--;
             }
 
@@ -83,6 +45,47 @@ public class QuickSort {
     }
 
 
+//--------------------------------------------------------------------------------------------------------------------
+
+    //method to find pivot position and it is used for Sorting Descending Order
+    // static int findPivot(int arr[],int low,int high){
+    //     int i=low;
+    //     int j=high;
+    //     int pivot=low;  //here pivot assume is the first element in a array(partition)
+
+    //     //run while loop upto i<j
+    //     while(i<j){
+
+    //         //while arr[i] is less then pivot then i++   and i should go upto high
+    //         while(arr[i]>=arr[pivot] && i<high){
+    //             i++;
+    //         }
+
+    //         //while arr[i] is greater than pivot then j--   and j should go upto low
+    //         while(arr[j]<arr[pivot] && j>low){
+    //             j--;
+    //         }
+
+
+    //         //if i and j stucks then swap them i and j   and again while loop runs 
+    //         if(i<j){
+    //             int temp=arr[i];
+    //             arr[i]=arr[j];
+    //             arr[j]=temp;
+    //         }
+    //     }
+
+    //     //if above while loop condition fails means i exceded j then swap pivot with arr[j]
+    //     //And here the pivot is placed at its proper position
+    //     int temp=arr[j];
+    //     arr[j]=arr[pivot];
+    //     arr[pivot]=temp;
+    
+    //     //and now the pivot will be at j position and then return position of pivot means j
+    //     return j;
+    // }
+
+
 
     //method to sort array by quickSort
     static void quickSort(int arr[],int low,int high){
@@ -100,8 +103,6 @@ public class QuickSort {
             //Now ca;; quickSort on right partition of pivot which is from ( pivotIdx to high )
             quickSort(arr, pivotIdx+1, high);
         }
-
-        
     }
 
     public static void main(String[] args) {

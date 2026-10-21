@@ -1,6 +1,6 @@
+package Mixed;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Collection;
+
 import java.util.Collections;
 import java.util.List;
 
@@ -8,11 +8,11 @@ public class MathBasics {
 
     //time complexity is logbase10(num) beacause num is divided by 10 
     int countdigit(int num){
-        int count=0;
-        while(num>0){
-        int rem=num%10;
-        count++;
-        num=num/10;
+            int count=0;
+            while(num>0){
+            //int rem=num%10;
+            count++;
+            num=num/10;
         }
         return count;
     }
@@ -49,7 +49,7 @@ public class MathBasics {
 
     Boolean arnStrong(int num){
         int original=num;
-        int rev=0;
+        //int rev=0;
         int sum=0;
         while(num>0){
             int lastdigit=num%10;
@@ -70,7 +70,7 @@ public class MathBasics {
         //     i++;
         // }/
 
-        List l=new ArrayList<>();
+        List<Integer> l=new ArrayList<>();
         for(int i=1;(i*i)<=num;i++){
             if(num%i==0){
                 l.add(i);

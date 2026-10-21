@@ -7,6 +7,7 @@ import java.util.Arrays;
 //best case = O(n) because if already sorted then while loop do not get executed
 public class InsertionSort {
     
+    // 50,20,10,40,30
     static void insertion(int arr[]){
         for(int i=0;i<arr.length;i++){
             int j=i;
@@ -24,7 +25,7 @@ public class InsertionSort {
     }
 
     public static void main(String[] args) {
-        int arr[]={10,2,14,23,12};
+        int arr[]={50,20,10,40,30};
         insertion(arr);
     }
 }

@@ -1,3 +1,4 @@
+package Mixed;
 public class Patterns {
 
 /* 

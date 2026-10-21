@@ -1,3 +1,4 @@
+package Mixed;
 //count each alphabet from given String
 // a b d f a d f z
 public class Hashing {

@@ -19,7 +19,6 @@ public class SelectionSort {
                 //     arr[j]=temp;
                 // }
 
-
                 if(arr[small]>arr[j]){
                     small=j;
                 }
